@@ -1,38 +1,102 @@
-.App {
-  text-align: center;
+/* src/App.css */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.category-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn {
+  border-radius: 0.375rem;
+}
+
+.card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.min-vh-100 {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.flex-grow-1 {
+  flex-grow: 1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* src/App.css - Enhanced Active State Styles */
+
+/* Active link styles */
+.navbar-nav .nav-link.active {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active::after {
+  /* width: 70% !important; */
+}
+
+/* Active dropdown toggle */
+.nav-link.dropdown-toggle.active {
+  color: #fff !important;
+}
+
+/* Active dropdown items */
+.dropdown-item.active,
+.dropdown-item:active {
+  background-color: #0d6efd !important;
+  color: white !important;
+}
+
+/* Active cart button */
+.btn-primary {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Active user dropdown icon */
+.text-light.active {
+  color: #86b7fe !important;
+}
+
+/* Animation for active state changes */
+.navbar-nav .nav-link,
+.dropdown-item,
+.btn {
+  transition: all 0.3s ease;
+}
+
+/* Mobile responsive active states */
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0.375rem;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .dropdown-menu {
+    background-color: #2c3034;
+  }
+  
+  .dropdown-item {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  
+  .dropdown-item:hover,
+  .dropdown-item:focus {
+    background-color: #3d4145;
+    color: #fff;
+  }
+  
+  .dropdown-item.active {
+    background-color: #0d6efd !important;
   }
 }
